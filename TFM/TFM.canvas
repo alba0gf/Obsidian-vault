@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"393f9d5df1c6e04e","type":"text","text":"TFM","x":-120,"y":-20,"width":120,"height":60},
+		{"id":"f6988c3ee7d9f368","type":"text","text":"Herramientas","x":-192,"y":-237,"width":250,"height":60},
+		{"id":"52f612570dd96692","type":"file","file":"TFM/MoSeq y Key point-MoSeq.md","x":-80,"y":-900,"width":340,"height":400},
+		{"id":"e6e4671e7d3e9dc3","type":"file","file":"TFM/SLEAP.md","x":-740,"y":-900,"width":400,"height":560}
+	],
+	"edges":[
+		{"id":"351abaeb81233436","fromNode":"393f9d5df1c6e04e","fromSide":"top","toNode":"f6988c3ee7d9f368","toSide":"bottom"},
+		{"id":"b80ce6f0087f801c","fromNode":"f6988c3ee7d9f368","fromSide":"top","toNode":"e6e4671e7d3e9dc3","toSide":"bottom"},
+		{"id":"cfed136fec367f11","fromNode":"f6988c3ee7d9f368","fromSide":"top","toNode":"52f612570dd96692","toSide":"bottom"}
+	]
+}

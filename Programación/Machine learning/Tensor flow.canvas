@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"a49355da8e776aeb","type":"file","file":"Programación/Machine learning/Código tensorflow.md","x":-595,"y":-905,"width":400,"height":400},
+		{"id":"4936e2bbb53bdeb5","type":"text","text":"TFM","x":-189,"y":-63,"width":149,"height":63},
+		{"id":"141f8f8ba19e082d","type":"text","text":"Tensor flow","x":-183,"y":-280,"width":163,"height":60},
+		{"id":"be573e69bb2f07b2","type":"text","text":"código","x":-419,"y":-410,"width":250,"height":60},
+		{"id":"87dccef8dadf7f14","x":-1256,"y":-262,"width":935,"height":712,"type":"text","text":"Tensor: Una unidad de almacenamiento de tipo escalar, array o matriz que guarda datos. Ademas, permite que las operaciones matematicas que se realizan en una red neuronal se hagan mas rapido (GPU, TPU\n\n[![What is the Tensor in deep learning? | by Bala Venkatesh |  DataDrivenInvestor](https://miro.medium.com/v2/resize:fit:1302/0*r3diVuJ6bnCeh9ri)![What is the Tensor in deep learning? | by Bala Venkatesh |  DataDrivenInvestor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD5_PkyuEJ8ZfUrK8eRxpciNX4bJBM2F-_Gg&s)](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmedium.datadriveninvestor.com%2Fwhat-is-the-tensor-in-deep-learning-77c2af7224a1&psig=AOvVaw0pGAmyWHPZYQAlP7q_0MaC&ust=1748521850100000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCNCE79CVxo0DFQAAAAAdAAAAABAE)"}
+	],
+	"edges":[
+		{"id":"0b3803b7c81f12de","fromNode":"4936e2bbb53bdeb5","fromSide":"top","toNode":"141f8f8ba19e082d","toSide":"bottom"},
+		{"id":"3092fcb923bc4788","fromNode":"141f8f8ba19e082d","fromSide":"top","toNode":"be573e69bb2f07b2","toSide":"bottom"},
+		{"id":"bb1bd1a65e78bad6","fromNode":"be573e69bb2f07b2","fromSide":"top","toNode":"a49355da8e776aeb","toSide":"bottom"},
+		{"id":"420a75c267e9ac42","fromNode":"141f8f8ba19e082d","fromSide":"left","toNode":"87dccef8dadf7f14","toSide":"right"}
+	]
+}

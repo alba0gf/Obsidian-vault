@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"ec89bd76b4792b15","x":-384,"y":-783,"width":400,"height":400,"type":"file","file":"Comparaciones multiples.md"},
+		{"id":"9c45049a56cad6e3","x":-157,"y":4,"width":188,"height":60,"type":"text","text":"## Estadística\n"},
+		{"id":"a094fa9e182c0cef","x":-340,"y":-275,"width":345,"height":50,"type":"text","text":"#### 4. Comparaciones múltiples"}
+	],
+	"edges":[
+		{"id":"c64ac81b3724d7ff","fromNode":"9c45049a56cad6e3","fromSide":"top","toNode":"a094fa9e182c0cef","toSide":"bottom"},
+		{"id":"9036736f0574f093","fromNode":"a094fa9e182c0cef","fromSide":"top","toNode":"ec89bd76b4792b15","toSide":"bottom"}
+	]
+}

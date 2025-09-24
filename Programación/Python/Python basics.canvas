@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"4112bd265f6689ef","type":"text","text":"# Python","x":-169,"y":-43,"width":217,"height":50},
+		{"id":"43c26eea53f790c7","type":"file","file":"Programación/Python/1. funciones.md","x":-494,"y":-443,"width":194,"height":103},
+		{"id":"8ea2cb12dff03834","type":"file","file":"Programación/Python/2. booleanos y condicionales.md","x":-94,"y":-376,"width":283,"height":90},
+		{"id":"bee8c6056df27420","type":"text","text":"## 3. Listas","x":297,"y":-99,"width":183,"height":56},
+		{"id":"713fc90d067f529f","type":"file","file":"Programación/Python/Slicing.md","x":1000,"y":-100,"width":400,"height":400},
+		{"id":"4746065157e6e8cd","type":"file","file":"Programación/Python/Indexar.md","x":880,"y":-600,"width":400,"height":400},
+		{"id":"583937161ee8e59a","type":"file","file":"Programación/Python/Modificar listas.md","x":880,"y":400,"width":400,"height":400},
+		{"id":"69d30324a07ae27e","type":"file","file":"Programación/Python/Objetos.md","x":189,"y":140,"width":697,"height":841},
+		{"id":"1fd2ec54f4afca99","type":"file","file":"Programación/Python/4. loops.md","x":-176,"y":234,"width":164,"height":66},
+		{"id":"b9c2c4e4bc45a654","type":"text","text":"## \"for\" \"in\"","x":-486,"y":328,"width":166,"height":72},
+		{"id":"13613fe63f586cfc","type":"file","file":"Programación/Python/\"for\" \"in\" loops.md","x":-813,"y":458,"width":453,"height":522},
+		{"id":"3e03f4f4bf48f0b2","type":"text","text":"## Vectores\n","x":-586,"y":-43,"width":153,"height":50},
+		{"id":"6e59cd4f09a5d3a6","type":"file","file":"Programación/Machine learning/Vectores.md","x":-1160,"y":-443,"width":440,"height":583}
+	],
+	"edges":[
+		{"id":"55fb5d97db5191d3","fromNode":"4112bd265f6689ef","fromSide":"top","toNode":"43c26eea53f790c7","toSide":"bottom"},
+		{"id":"cc0001518f8bdb26","fromNode":"4112bd265f6689ef","fromSide":"top","toNode":"8ea2cb12dff03834","toSide":"bottom"},
+		{"id":"066d88e1fa5142df","fromNode":"4112bd265f6689ef","fromSide":"bottom","toNode":"1fd2ec54f4afca99","toSide":"top"},
+		{"id":"c5969ca3b198f970","fromNode":"4112bd265f6689ef","fromSide":"right","toNode":"bee8c6056df27420","toSide":"left"},
+		{"id":"b5685179a1e6e195","fromNode":"bee8c6056df27420","fromSide":"right","toNode":"4746065157e6e8cd","toSide":"left"},
+		{"id":"b9dbdbb243e09674","fromNode":"bee8c6056df27420","fromSide":"right","toNode":"713fc90d067f529f","toSide":"left"},
+		{"id":"50762e86890fa788","fromNode":"bee8c6056df27420","fromSide":"right","toNode":"583937161ee8e59a","toSide":"left"},
+		{"id":"e221d550e5e22cff","fromNode":"4112bd265f6689ef","fromSide":"right","toNode":"69d30324a07ae27e","toSide":"left"},
+		{"id":"bcd0635ecbe73d20","fromNode":"1fd2ec54f4afca99","fromSide":"bottom","toNode":"b9c2c4e4bc45a654","toSide":"top"},
+		{"id":"0b4602a5d07b39e8","fromNode":"b9c2c4e4bc45a654","fromSide":"bottom","toNode":"13613fe63f586cfc","toSide":"top"},
+		{"id":"8c9bac7260d6244c","fromNode":"4112bd265f6689ef","fromSide":"left","toNode":"3e03f4f4bf48f0b2","toSide":"right"},
+		{"id":"bb60223b25c22806","fromNode":"3e03f4f4bf48f0b2","fromSide":"left","toNode":"6e59cd4f09a5d3a6","toSide":"right"}
+	]
+}

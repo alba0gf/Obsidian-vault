@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "dad4a815439eac0f",
+    "type": "split",
+    "children": [
+      {
+        "id": "f8e8c136e61add0b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d905834c94e87eff",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "81bd2d3ec2d65c6c",
+    "type": "split",
+    "children": [
+      {
+        "id": "27941a0564ca6b1c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a7d8fe012861fd86",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "906eb0694cd763c8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c10e3b31ae794e7f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "cbdae16df79b45b6",
+    "type": "split",
+    "children": [
+      {
+        "id": "bc174a4919070f3c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d00b0754145ace2a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Machine learning/Machine learning.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Machine learning"
+            }
+          },
+          {
+            "id": "e5d000329af4ade5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Machine learning/Machine learning.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Machine learning"
+            }
+          },
+          {
+            "id": "ccea4b2d321e7f29",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f885d8ce38524021",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Machine learning/Machine learning.canvas"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Machine learning"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "remotely-save:Remotely Save": false
+    }
+  },
+  "active": "d905834c94e87eff",
+  "lastOpenFiles": [
+    "Programación/Python/Python basics.canvas",
+    "Assets/ChatGPT Image Sep 24, 2025 at 09_42_02 AM.png",
+    "Programación/Librerias/Scikit-learn/Scikit-learn.canvas",
+    "Programación/Command line.canvas",
+    "Estadística/Untitled.canvas",
+    "TFM/Regresión lineal multivariable.md",
+    "Programación/Machine learning/Machine learning.canvas",
+    "Programación/Machine learning/Matemáticas/Regresión lineal univariable.md",
+    "Programación/Machine learning/Vectores.md",
+    "Assets/Pasted image 20241002153447.png",
+    "Assets/Pasted image 20241002152847.png",
+    "Comparaciones multiples.md",
+    "Estadística",
+    "Programación/Command line.md",
+    "Programación/Python/Python.md",
+    "Programación/Git bash.md",
+    "Programación/Machine learning/Tensor flow.canvas",
+    "Programación/R.md",
+    "Microglia to understand and treat Ndegenerative disease.md",
+    "Programación/Machine learning/Código tensorflow.md",
+    "TFM/lab meeting rosalba 5-6 \"Individual variability of social behavior in group housed mice\".canvas",
+    "TFM/TFM.canvas",
+    "Vida/Búsqueda de trabajo.md",
+    "Programación/Machine learning/Underfitting y overfitting.md",
+    "Vida/Quarterly quests/Quarterly Quests 2025.md",
+    "Programación/Machine learning/Matemáticas/Clasificación (Logistic regression).md",
+    "Programación/Machine learning/Tips prácticos.md",
+    "Assets/Pasted image 20250502121256.png",
+    "Programación/Librerias/Scikit-learn",
+    "Programación/Librerias",
+    "Programación/Python/Numpy (np).md",
+    "Programación/Machine learning/Matemáticas/Aprendizaje supervisado.md",
+    "Programación/Python/Objetos.md",
+    "Vida/Agenda.md",
+    "Vida/Quarterly quests",
+    "Vida/Diario salud.md",
+    "Programación/Python/\"for\" \"in\" loops.md",
+    "Programación/Python/Indexar.md",
+    "Programación/Python/4. loops.md",
+    "Programación/Python/3. listas.md",
+    "Programación/Python/2. booleanos y condicionales.md",
+    "TFM",
+    "Assets/Pasted image 20241023172838.png",
+    "Assets/Pasted image 20241023172650.png",
+    "Assets/Pasted image 20241023172421.png",
+    "Assets/Pasted image 20241023165651.png",
+    "Assets/Pasted image 20241023165635.png",
+    "Assets/Pasted image 20241023165551.png",
+    "Programación/Python",
+    "Programación",
+    "Programación/Machine learning/Matemáticas",
+    "Vida",
+    "filosofía/filosofía.canvas",
+    "filosofía"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"0dffd011320399a0","x":-121,"y":-31,"width":439,"height":121,"color":"1","type":"text","text":"## Individual variability of social behavior in group housed mice"},
+		{"id":"59e6bfaa52c00ded","x":-292,"y":181,"width":333,"height":164,"type":"text","text":"intro: group of mice -->.individual behavior?\n\nshank3 vs wt\n\n- rfid chip. tracking young and old."},
+		{"id":"b216446ef5f2fe41","x":-108,"y":460,"width":324,"height":145,"type":"text","text":"live mouse tracker: \ndata : ¿how to analize the data big? \n- Only nights --> 1 value per behavior per mice"},
+		{"id":"988e35dd577c0427","x":-292,"y":671,"width":465,"height":241,"type":"text","text":"young mice: PCA --> with single values. normaliced per value. \n-- result: no differences. mice from the same group tend to show similar behavior, cohort effect. But not very big differences.\n- Hanna: shank only cohort shows way less variance, she should look at the variance.\n- Statistics? ---> just PCA"},
+		{"id":"e82ebb4d4b79cea6","x":394,"y":653,"width":425,"height":287,"type":"text","text":"Old mice:\n\n-- Results: separation between groups, specially between shank3 and the other twho  cohorts. H1: \n\n\nBehaviors individual\n- Stop alone: \n"},
+		{"id":"e015d520c2ec4c4f","x":252,"y":163,"width":766,"height":376,"type":"text","text":"Clustering analysiss: \n8 values per animal. Distance between all the 8 points of each animal.\n- Normalization: per cohort (cage) ¿? i dont understand. \n\t- All the animals in the cage exhibit similar behaviors\n\nResults: Mixed group mice show a middle social behavior (wt less social, shank3 better thatn shank3 alone)\n\n\nproblems with data normalization"},
+		{"id":"53ef4fa76fc7afc1","x":362,"y":-159,"width":250,"height":60,"type":"text","text":"cohorts:\n- wt + shank3\n- shank 3\n"}
+	],
+	"edges":[
+		{"id":"8f30f1f217b9420f","fromNode":"0dffd011320399a0","fromSide":"bottom","toNode":"59e6bfaa52c00ded","toSide":"right"},
+		{"id":"51b7803103597b46","fromNode":"59e6bfaa52c00ded","fromSide":"bottom","toNode":"b216446ef5f2fe41","toSide":"top"},
+		{"id":"5c06e574f421bc98","fromNode":"b216446ef5f2fe41","fromSide":"bottom","toNode":"988e35dd577c0427","toSide":"top"},
+		{"id":"4533164285694bda","fromNode":"b216446ef5f2fe41","fromSide":"bottom","toNode":"e82ebb4d4b79cea6","toSide":"top"},
+		{"id":"b6563f592dc5619e","fromNode":"0dffd011320399a0","fromSide":"bottom","toNode":"e015d520c2ec4c4f","toSide":"top"},
+		{"id":"b3dd3d3ea82b768b","fromNode":"0dffd011320399a0","fromSide":"right","toNode":"53ef4fa76fc7afc1","toSide":"left"}
+	]
+}

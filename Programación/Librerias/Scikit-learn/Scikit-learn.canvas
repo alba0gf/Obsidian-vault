@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"064cd457a89d3c0f","x":-142,"y":-14,"width":250,"height":60,"type":"text","text":"Scikit-learn"},
+		{"id":"e8358770aa7020be","x":-420,"y":-97,"width":250,"height":60,"type":"text","text":"Unsupervised learning"},
+		{"id":"9727f9fe4f48e374","x":-489,"y":176,"width":250,"height":50,"type":"text","text":"Decomposing signals in components"},
+		{"id":"6487896535f655c1","x":-637,"y":276,"width":250,"height":60,"type":"text","text":"PCA (principal component analysis)"},
+		{"id":"cbcb529a5ca441d6","x":-1145,"y":388,"width":524,"height":534,"type":"text","text":"https://scikit-learn.org/stable/modules/decomposition.html#\n\n## 3. Steps in PCA:\n\n**Mean Centering:** PCA begins by subtracting the mean of each feature from the data. This centers the data around the origin.  \n**Covariance Matrix:** PCA calculates the covariance matrix of the mean-centered data. The covariance matrix provides information about how features are related to each other.  \n**Eigenvalue Decomposition:** PCA then performs eigenvalue decomposition on the covariance matrix. This yields the eigenvalues and eigenvectors of the matrix.  \n**Selecting Principal Components:** The principal components are selected based on the eigenvalues. Components associated with larger eigenvalues capture more variance and are considered more important.  \n**Projection:** Finally, the original data is projected onto the selected principal components to obtain a lower-dimensional representation.\n![[Pasted image 20250502121256.png]]"}
+	],
+	"edges":[
+		{"id":"a11ab0e0e335acde","fromNode":"064cd457a89d3c0f","fromSide":"top","toNode":"e8358770aa7020be","toSide":"right"},
+		{"id":"a81dd42b873f4224","fromNode":"e8358770aa7020be","fromSide":"bottom","toNode":"9727f9fe4f48e374","toSide":"left"},
+		{"id":"f2665ce34f75a6f6","fromNode":"9727f9fe4f48e374","fromSide":"bottom","toNode":"6487896535f655c1","toSide":"right"},
+		{"id":"7d0a1b03c8c091de","fromNode":"6487896535f655c1","fromSide":"bottom","toNode":"cbcb529a5ca441d6","toSide":"top"}
+	]
+}

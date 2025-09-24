@@ -1,0 +1,5 @@
+- Networking
+- Linkedin
+- Buscar prácticas: steptone, indeed. 
+- Oportunidades en mi area: investiga empresas --> mandar solicitudes
+- Aleman
